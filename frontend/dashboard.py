@@ -181,12 +181,12 @@ st.header("Traffic analytics", icon=":material/dashboard:")
 
 metric_help = {
     "Total Vehicles Detected": (
-        "Frame-level vehicle observations from available tracking CSVs. "
-        "A vehicle observed in multiple frames is counted multiple times."
+        "Distinct YOLO/ByteTrack vehicle track IDs from the available camera results. "
+        "Each track is counted once per camera; IDs are not globally deduplicated."
     ),
-    "Total Unique Vehicles": (
-        "Distinct track IDs summed across cameras. Track IDs are local to each camera "
-        "and are not globally deduplicated."
+    "Frame-Level Vehicle Observations": (
+        "Total vehicle rows in the tracking results. A vehicle seen in multiple frames "
+        "is counted once for each recorded frame."
     ),
     "Cross-Camera Matched Vehicles": (
         "Distinct appearance-match links in the existing matching results for current "
@@ -199,7 +199,7 @@ metric_help = {
 metric_specs = [
     (
         "Total Vehicles Detected",
-        f"{total_observations:,}" if total_observations is not None else "—",
+        f"{total_unique_vehicles:,}" if total_unique_vehicles is not None else "—",
     ),
     (
         VEHICLE_TYPE_LABELS["car"],
@@ -214,8 +214,8 @@ metric_specs = [
         f"{vehicle_type_counts['truck']:,}" if has_classification_results else "—",
     ),
     (
-        "Total Unique Vehicles",
-        f"{total_unique_vehicles:,}" if total_unique_vehicles is not None else "—",
+        "Frame-Level Vehicle Observations",
+        f"{total_observations:,}" if total_observations is not None else "—",
     ),
     (
         "Cross-Camera Matched Vehicles",

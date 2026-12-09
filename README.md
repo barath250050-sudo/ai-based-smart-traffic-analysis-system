@@ -8,17 +8,17 @@ appearance-match candidates.
 
 ## Run the dashboard
 
-Install the project's Python dependencies (`streamlit`, `altair`, `pandas`,
-`opencv-python`, and `ultralytics`), then run:
+Install the dashboard dependencies, then run:
 
 ```powershell
+pip install -r requirements.txt
 streamlit run frontend/dashboard.py
 ```
 
 The dashboard reads tracking CSVs and camera-matching results from `outputs/`.
-That directory is generated data and is intentionally excluded from Git.
-Statistics and annotated footage appear after the existing processing
-workflow has produced those files.
+The generated video files are excluded from Git; the selected analytics CSVs
+are included so the deployed dashboard has its statistics and charts.
 
 The four source videos and the `yolov8n.pt` model weight are included in this
-repository.
+repository. The Streamlit dashboard reads saved results and does not run YOLO
+inference.

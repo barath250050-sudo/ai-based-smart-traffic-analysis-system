@@ -1,0 +1,602 @@
+Video A,Vehicle A ID,Video B,Vehicle B ID,Similarity
+camera1.mp4,1,camera2.mp4,No candidate,0.6221994748929608
+camera1.mp4,10,camera2.mp4,495,0.8211456605756562
+camera1.mp4,100,camera2.mp4,No candidate,0
+camera1.mp4,1004,camera2.mp4,No candidate,0.7579788013321763
+camera1.mp4,101,camera2.mp4,No candidate,0
+camera1.mp4,1015,camera2.mp4,759,0.6295835580378386
+camera1.mp4,102,camera2.mp4,768,0.6836646825894197
+camera1.mp4,1022,camera2.mp4,No candidate,0
+camera1.mp4,1033,camera2.mp4,No candidate,0.7594255319796142
+camera1.mp4,1044,camera2.mp4,No candidate,0.7469663851076525
+camera1.mp4,1045,camera2.mp4,683,0.6643485194929376
+camera1.mp4,1050,camera2.mp4,No candidate,0.7371920249799758
+camera1.mp4,1053,camera2.mp4,No candidate,0
+camera1.mp4,1064,camera2.mp4,527,0.6096501959689834
+camera1.mp4,1069,camera2.mp4,516,0.8143749249829535
+camera1.mp4,1071,camera2.mp4,264,0.8849000641562101
+camera1.mp4,11,camera2.mp4,734,0.7909919137120998
+camera1.mp4,1114,camera2.mp4,No candidate,0
+camera1.mp4,1115,camera2.mp4,No candidate,0.6720986817086892
+camera1.mp4,1147,camera2.mp4,No candidate,0.7151478580202473
+camera1.mp4,115,camera2.mp4,406,0.7186057551540203
+camera1.mp4,1171,camera2.mp4,26,0.8076440485370374
+camera1.mp4,1176,camera2.mp4,277,0.6435219596255689
+camera1.mp4,1177,camera2.mp4,717,0.8948317618118774
+camera1.mp4,1186,camera2.mp4,No candidate,0.6502184264216077
+camera1.mp4,12,camera2.mp4,631,0.6658163160770333
+camera1.mp4,1205,camera2.mp4,No candidate,0.6485580898485219
+camera1.mp4,1210,camera2.mp4,90,0.6426969640758791
+camera1.mp4,1231,camera2.mp4,360,0.7566416864266732
+camera1.mp4,1244,camera2.mp4,552,0.6450760315346539
+camera1.mp4,1249,camera2.mp4,No candidate,0.645096214398836
+camera1.mp4,1255,camera2.mp4,329,0.7349168280876588
+camera1.mp4,1258,camera2.mp4,No candidate,0.7110021465062575
+camera1.mp4,1267,camera2.mp4,483,0.8816561971622769
+camera1.mp4,1271,camera2.mp4,No candidate,0.672895704975685
+camera1.mp4,1286,camera2.mp4,39,0.7618517324943094
+camera1.mp4,1293,camera2.mp4,No candidate,0.6414032871361581
+camera1.mp4,1298,camera2.mp4,589,0.6882521805827971
+camera1.mp4,13,camera2.mp4,405,0.8260231827304865
+camera1.mp4,1305,camera2.mp4,246,0.6099744393567348
+camera1.mp4,1306,camera2.mp4,567,0.6175485902600459
+camera1.mp4,1309,camera2.mp4,No candidate,0.6407149621901724
+camera1.mp4,1318,camera2.mp4,No candidate,0
+camera1.mp4,1321,camera2.mp4,130,0.8132084140441509
+camera1.mp4,1333,camera2.mp4,163,0.6544707829684461
+camera1.mp4,134,camera2.mp4,700,0.628840165272948
+camera1.mp4,1340,camera2.mp4,243,0.8418790218305207
+camera1.mp4,1344,camera2.mp4,No candidate,0.6607873292848052
+camera1.mp4,1347,camera2.mp4,13,0.8073300584527419
+camera1.mp4,1352,camera2.mp4,No candidate,0.7180130632273994
+camera1.mp4,1374,camera2.mp4,No candidate,0.678900842214663
+camera1.mp4,1386,camera2.mp4,No candidate,0.6577710585287364
+camera1.mp4,1387,camera2.mp4,398,0.7607669709074001
+camera1.mp4,1396,camera2.mp4,No candidate,0.7286740250842575
+camera1.mp4,14,camera2.mp4,No candidate,0
+camera1.mp4,1403,camera2.mp4,169,0.8006703878438639
+camera1.mp4,1406,camera2.mp4,253,0.6320393907966113
+camera1.mp4,1429,camera2.mp4,No candidate,0.765286162332472
+camera1.mp4,1430,camera2.mp4,No candidate,0
+camera1.mp4,1439,camera2.mp4,No candidate,0
+camera1.mp4,1442,camera2.mp4,No candidate,0.6512503177867035
+camera1.mp4,1462,camera2.mp4,59,0.6064596964196003
+camera1.mp4,1463,camera2.mp4,No candidate,0.6275151906932381
+camera1.mp4,1494,camera2.mp4,200,0.7904233564833327
+camera1.mp4,15,camera2.mp4,486,0.7260244264953838
+camera1.mp4,1505,camera2.mp4,No candidate,0
+camera1.mp4,1515,camera2.mp4,42,0.7025065179999804
+camera1.mp4,1519,camera2.mp4,310,0.6074526513115446
+camera1.mp4,1529,camera2.mp4,No candidate,0.6938788487697067
+camera1.mp4,1532,camera2.mp4,No candidate,0.7885920737935251
+camera1.mp4,1536,camera2.mp4,No candidate,0
+camera1.mp4,1537,camera2.mp4,No candidate,0
+camera1.mp4,1542,camera2.mp4,No candidate,0.6461315259429119
+camera1.mp4,1543,camera2.mp4,No candidate,0.7759230461994141
+camera1.mp4,1544,camera2.mp4,148,0.6862736863588248
+camera1.mp4,1555,camera2.mp4,116,0.6997674170785302
+camera1.mp4,1557,camera2.mp4,No candidate,0.6141253571775087
+camera1.mp4,156,camera2.mp4,No candidate,0.7015395051245406
+camera1.mp4,1564,camera2.mp4,No candidate,0.6401870296371097
+camera1.mp4,1573,camera2.mp4,No candidate,0.6544613959469558
+camera1.mp4,1580,camera2.mp4,No candidate,0
+camera1.mp4,1584,camera2.mp4,141,0.6266174525843374
+camera1.mp4,159,camera2.mp4,No candidate,0.6617116704408297
+camera1.mp4,1595,camera2.mp4,No candidate,0.6258938424118146
+camera1.mp4,16,camera2.mp4,572,0.6817190225963801
+camera1.mp4,1604,camera2.mp4,No candidate,0.6793193215139923
+camera1.mp4,1608,camera2.mp4,No candidate,0.6635416427361164
+camera1.mp4,1611,camera2.mp4,No candidate,0.6160898442831817
+camera1.mp4,1615,camera2.mp4,No candidate,0.6612768598169373
+camera1.mp4,1616,camera2.mp4,No candidate,0.6926448649698889
+camera1.mp4,1619,camera2.mp4,No candidate,0
+camera1.mp4,162,camera2.mp4,No candidate,0.6527695174949171
+camera1.mp4,1620,camera2.mp4,No candidate,0.6757011443796149
+camera1.mp4,1624,camera2.mp4,No candidate,0.645303608188409
+camera1.mp4,164,camera2.mp4,716,0.8735296855870991
+camera1.mp4,166,camera2.mp4,6,0.7210333213443341
+camera1.mp4,17,camera2.mp4,718,0.7733383667524542
+camera1.mp4,175,camera2.mp4,537,0.8966969100147072
+camera1.mp4,18,camera2.mp4,426,0.7363343735040437
+camera1.mp4,186,camera2.mp4,No candidate,0.7866805884484074
+camera1.mp4,19,camera2.mp4,19,0.6476330064654514
+camera1.mp4,193,camera2.mp4,No candidate,0
+camera1.mp4,199,camera2.mp4,590,0.6416182887576553
+camera1.mp4,2,camera2.mp4,1,0.6946131253704091
+camera1.mp4,206,camera2.mp4,196,0.8524456732663149
+camera1.mp4,209,camera2.mp4,No candidate,0.6469124449618492
+camera1.mp4,216,camera2.mp4,602,0.748601234938564
+camera1.mp4,22,camera2.mp4,5,0.7109049353792536
+camera1.mp4,220,camera2.mp4,343,0.6267772422072424
+camera1.mp4,229,camera2.mp4,193,0.6044413899874794
+camera1.mp4,234,camera2.mp4,750,0.7293271916710404
+camera1.mp4,235,camera2.mp4,No candidate,0.6870555722595162
+camera1.mp4,248,camera2.mp4,730,0.6005150369250585
+camera1.mp4,249,camera2.mp4,348,0.7774093390412407
+camera1.mp4,252,camera2.mp4,No candidate,0.6729516445886653
+camera1.mp4,259,camera2.mp4,No candidate,0.6867629803190456
+camera1.mp4,260,camera2.mp4,No candidate,0.6326586963194343
+camera1.mp4,277,camera2.mp4,No candidate,0.6261130989691214
+camera1.mp4,282,camera2.mp4,No candidate,0.6459949723365345
+camera1.mp4,293,camera2.mp4,No candidate,0
+camera1.mp4,295,camera2.mp4,No candidate,0.6728671218797592
+camera1.mp4,298,camera2.mp4,88,0.7559320067900992
+camera1.mp4,3,camera2.mp4,691,0.8190850233744866
+camera1.mp4,302,camera2.mp4,147,0.6618005225174997
+camera1.mp4,305,camera2.mp4,No candidate,0
+camera1.mp4,308,camera2.mp4,4,0.8522807898991194
+camera1.mp4,313,camera2.mp4,129,0.734068700700121
+camera1.mp4,319,camera2.mp4,261,0.7649338433891866
+camera1.mp4,322,camera2.mp4,No candidate,0
+camera1.mp4,329,camera2.mp4,548,0.6148397682024891
+camera1.mp4,334,camera2.mp4,No candidate,0
+camera1.mp4,337,camera2.mp4,No candidate,0.7814146305647923
+camera1.mp4,345,camera2.mp4,338,0.7974527205473232
+camera1.mp4,346,camera2.mp4,No candidate,0.6993880647781316
+camera1.mp4,353,camera2.mp4,No candidate,0.7626223439554494
+camera1.mp4,360,camera2.mp4,287,0.8521768199919635
+camera1.mp4,367,camera2.mp4,No candidate,0.6580494103264227
+camera1.mp4,371,camera2.mp4,No candidate,0.671102145902444
+camera1.mp4,374,camera2.mp4,No candidate,0
+camera1.mp4,375,camera2.mp4,151,0.6450770689518222
+camera1.mp4,376,camera2.mp4,630,0.7940637824099696
+camera1.mp4,377,camera2.mp4,No candidate,0
+camera1.mp4,388,camera2.mp4,No candidate,0
+camera1.mp4,389,camera2.mp4,No candidate,0
+camera1.mp4,390,camera2.mp4,474,0.6623555941935372
+camera1.mp4,4,camera2.mp4,No candidate,0.6254994128296798
+camera1.mp4,407,camera2.mp4,413,0.7711927334589557
+camera1.mp4,413,camera2.mp4,No candidate,0.6657967635753635
+camera1.mp4,420,camera2.mp4,9,0.8634474418980439
+camera1.mp4,423,camera2.mp4,No candidate,0.6633201942373772
+camera1.mp4,438,camera2.mp4,No candidate,0
+camera1.mp4,443,camera2.mp4,No candidate,0.6960373543298637
+camera1.mp4,444,camera2.mp4,No candidate,0
+camera1.mp4,445,camera2.mp4,No candidate,0
+camera1.mp4,446,camera2.mp4,No candidate,0.6997785133566473
+camera1.mp4,466,camera2.mp4,No candidate,0.7153366489567449
+camera1.mp4,479,camera2.mp4,No candidate,0
+camera1.mp4,480,camera2.mp4,No candidate,0.7127916032459966
+camera1.mp4,487,camera2.mp4,No candidate,0.7053424845630172
+camera1.mp4,49,camera2.mp4,No candidate,0.6533919130177421
+camera1.mp4,496,camera2.mp4,649,0.8250692000522234
+camera1.mp4,5,camera2.mp4,3,0.7711075607042213
+camera1.mp4,50,camera2.mp4,No candidate,0
+camera1.mp4,501,camera2.mp4,No candidate,0.6955047430433184
+camera1.mp4,512,camera2.mp4,No candidate,0
+camera1.mp4,514,camera2.mp4,No candidate,0.7306378507003487
+camera1.mp4,515,camera2.mp4,No candidate,0
+camera1.mp4,516,camera2.mp4,No candidate,0.646769812905115
+camera1.mp4,523,camera2.mp4,No candidate,0
+camera1.mp4,525,camera2.mp4,No candidate,0.6729614220370572
+camera1.mp4,534,camera2.mp4,No candidate,0.7738923012345017
+camera1.mp4,541,camera2.mp4,427,0.9097470371741481
+camera1.mp4,548,camera2.mp4,No candidate,0
+camera1.mp4,55,camera2.mp4,No candidate,0.644739510322978
+camera1.mp4,571,camera2.mp4,107,0.6011017437372225
+camera1.mp4,599,camera2.mp4,No candidate,0
+camera1.mp4,6,camera2.mp4,No candidate,0.6589339058985926
+camera1.mp4,602,camera2.mp4,574,0.7777366340138261
+camera1.mp4,606,camera2.mp4,178,0.7701999784321072
+camera1.mp4,613,camera2.mp4,238,0.6363561345384261
+camera1.mp4,615,camera2.mp4,324,0.7005964260176032
+camera1.mp4,619,camera2.mp4,No candidate,0
+camera1.mp4,62,camera2.mp4,No candidate,0
+camera1.mp4,628,camera2.mp4,No candidate,0.6277849403423462
+camera1.mp4,631,camera2.mp4,No candidate,0.7813287425436801
+camera1.mp4,635,camera2.mp4,No candidate,0
+camera1.mp4,636,camera2.mp4,No candidate,0
+camera1.mp4,657,camera2.mp4,705,0.6520888063046256
+camera1.mp4,660,camera2.mp4,459,0.6830602953112775
+camera1.mp4,661,camera2.mp4,No candidate,0
+camera1.mp4,679,camera2.mp4,No candidate,0
+camera1.mp4,684,camera2.mp4,No candidate,0.6586675198930634
+camera1.mp4,691,camera2.mp4,No candidate,0.657100867734109
+camera1.mp4,694,camera2.mp4,No candidate,0.6030827235712546
+camera1.mp4,7,camera2.mp4,No candidate,0.7009073375271877
+camera1.mp4,707,camera2.mp4,No candidate,0.6318175983010195
+camera1.mp4,726,camera2.mp4,No candidate,0
+camera1.mp4,73,camera2.mp4,No candidate,0
+camera1.mp4,730,camera2.mp4,534,0.7374009087131209
+camera1.mp4,74,camera2.mp4,No candidate,0
+camera1.mp4,745,camera2.mp4,No candidate,0.6574997596258175
+camera1.mp4,750,camera2.mp4,No candidate,0.6797017771324138
+camera1.mp4,759,camera2.mp4,611,0.839759039242369
+camera1.mp4,760,camera2.mp4,No candidate,0
+camera1.mp4,765,camera2.mp4,No candidate,0.6573378246176524
+camera1.mp4,770,camera2.mp4,221,0.8093407903632486
+camera1.mp4,771,camera2.mp4,No candidate,0.647232193613687
+camera1.mp4,772,camera2.mp4,No candidate,0.676442377089714
+camera1.mp4,773,camera2.mp4,462,0.6878959594270248
+camera1.mp4,78,camera2.mp4,544,0.6532548703753264
+camera1.mp4,782,camera2.mp4,No candidate,0
+camera1.mp4,783,camera2.mp4,No candidate,0
+camera1.mp4,790,camera2.mp4,No candidate,0
+camera1.mp4,791,camera2.mp4,615,0.6158962946207133
+camera1.mp4,796,camera2.mp4,No candidate,0.6195985858023362
+camera1.mp4,8,camera2.mp4,No candidate,0.6814483498720886
+camera1.mp4,82,camera2.mp4,No candidate,0.6851126998136605
+camera1.mp4,826,camera2.mp4,725,0.6953328182031684
+camera1.mp4,828,camera2.mp4,No candidate,0.6542180430657591
+camera1.mp4,83,camera2.mp4,698,0.6085973016305083
+camera1.mp4,831,camera2.mp4,No candidate,0.6761338992220502
+camera1.mp4,832,camera2.mp4,No candidate,0.6781678600379476
+camera1.mp4,84,camera2.mp4,No candidate,0.6559740017428335
+camera1.mp4,845,camera2.mp4,No candidate,0
+camera1.mp4,863,camera2.mp4,No candidate,0.7378573368262022
+camera1.mp4,864,camera2.mp4,No candidate,0.5622074458924724
+camera1.mp4,869,camera2.mp4,No candidate,0
+camera1.mp4,884,camera2.mp4,No candidate,0.6529819243623657
+camera1.mp4,9,camera2.mp4,No candidate,0.6122419985076674
+camera1.mp4,906,camera2.mp4,No candidate,0.5815859319959015
+camera1.mp4,91,camera2.mp4,No candidate,0.7145220578973048
+camera1.mp4,914,camera2.mp4,640,0.72580905023545
+camera1.mp4,915,camera2.mp4,No candidate,0.6578899714655015
+camera1.mp4,916,camera2.mp4,No candidate,0
+camera1.mp4,921,camera2.mp4,No candidate,0.675403474379219
+camera1.mp4,922,camera2.mp4,No candidate,0.60430659389962
+camera1.mp4,931,camera2.mp4,No candidate,0.6578358460463889
+camera1.mp4,932,camera2.mp4,No candidate,0
+camera1.mp4,941,camera2.mp4,No candidate,0
+camera1.mp4,953,camera2.mp4,733,0.6869067043544834
+camera1.mp4,962,camera2.mp4,No candidate,0
+camera1.mp4,971,camera2.mp4,562,0.9085087647930643
+camera1.mp4,975,camera2.mp4,No candidate,0
+camera1.mp4,1,tr 3.mp4,No candidate,0.7568155462535406
+camera1.mp4,10,tr 3.mp4,No candidate,0.8366302252432762
+camera1.mp4,100,tr 3.mp4,10,0.8083397826014603
+camera1.mp4,1004,tr 3.mp4,30,0.869443451965249
+camera1.mp4,101,tr 3.mp4,No candidate,0.6796942139927696
+camera1.mp4,1015,tr 3.mp4,No candidate,0.7664357870274637
+camera1.mp4,102,tr 3.mp4,No candidate,0.8060770338050796
+camera1.mp4,1022,tr 3.mp4,No candidate,0.7694116324906541
+camera1.mp4,1033,tr 3.mp4,No candidate,0.8345381927633474
+camera1.mp4,1044,tr 3.mp4,No candidate,0.7774474420443611
+camera1.mp4,1045,tr 3.mp4,No candidate,0.7848998214648049
+camera1.mp4,1050,tr 3.mp4,No candidate,0.8512836307799182
+camera1.mp4,1053,tr 3.mp4,No candidate,0.7119677329415735
+camera1.mp4,1064,tr 3.mp4,No candidate,0.7708793069505668
+camera1.mp4,1069,tr 3.mp4,No candidate,0.7982523854316599
+camera1.mp4,1071,tr 3.mp4,No candidate,0.7624004462287415
+camera1.mp4,11,tr 3.mp4,No candidate,0.7861873101937955
+camera1.mp4,1114,tr 3.mp4,No candidate,0.5929066965284034
+camera1.mp4,1115,tr 3.mp4,No candidate,0.7286980497217898
+camera1.mp4,1147,tr 3.mp4,No candidate,0.7822657381374047
+camera1.mp4,115,tr 3.mp4,No candidate,0.7664634361588405
+camera1.mp4,1171,tr 3.mp4,42,0.8681913504517371
+camera1.mp4,1176,tr 3.mp4,No candidate,0.8418548238201415
+camera1.mp4,1177,tr 3.mp4,No candidate,0.8640423693749876
+camera1.mp4,1186,tr 3.mp4,No candidate,0.8689723072624637
+camera1.mp4,12,tr 3.mp4,No candidate,0.8158752076547685
+camera1.mp4,1205,tr 3.mp4,No candidate,0.8077536177169444
+camera1.mp4,1210,tr 3.mp4,93,0.6970078479674452
+camera1.mp4,1231,tr 3.mp4,No candidate,0.7472530263615241
+camera1.mp4,1244,tr 3.mp4,No candidate,0.8005633177854736
+camera1.mp4,1249,tr 3.mp4,No candidate,0.7592518168909377
+camera1.mp4,1255,tr 3.mp4,No candidate,0.8997659066602964
+camera1.mp4,1258,tr 3.mp4,No candidate,0.7891268487764613
+camera1.mp4,1267,tr 3.mp4,No candidate,0.8471019125184074
+camera1.mp4,1271,tr 3.mp4,No candidate,0.7352760260431137
+camera1.mp4,1286,tr 3.mp4,No candidate,0.8132460835965349
+camera1.mp4,1293,tr 3.mp4,13,0.847193003373051
+camera1.mp4,1298,tr 3.mp4,No candidate,0.8795440174892014
+camera1.mp4,13,tr 3.mp4,49,0.8957966712964331
+camera1.mp4,1305,tr 3.mp4,No candidate,0.8482211943293736
+camera1.mp4,1306,tr 3.mp4,No candidate,0.822768414154595
+camera1.mp4,1309,tr 3.mp4,No candidate,0.8805150927789822
+camera1.mp4,1318,tr 3.mp4,No candidate,0.5986629628731668
+camera1.mp4,1321,tr 3.mp4,102,0.8645659396228014
+camera1.mp4,1333,tr 3.mp4,No candidate,0.6738276505293651
+camera1.mp4,134,tr 3.mp4,No candidate,0.8719189227937707
+camera1.mp4,1340,tr 3.mp4,No candidate,0.829329592244113
+camera1.mp4,1344,tr 3.mp4,No candidate,0.8305302783881194
+camera1.mp4,1347,tr 3.mp4,No candidate,0.7970363625400485
+camera1.mp4,1352,tr 3.mp4,No candidate,0.7429372739722739
+camera1.mp4,1374,tr 3.mp4,No candidate,0.8046562909737929
+camera1.mp4,1386,tr 3.mp4,No candidate,0.834877238628594
+camera1.mp4,1387,tr 3.mp4,5,0.856631499321493
+camera1.mp4,1396,tr 3.mp4,No candidate,0.826669123734094
+camera1.mp4,14,tr 3.mp4,No candidate,0.7482337002351089
+camera1.mp4,1403,tr 3.mp4,No candidate,0.8657788552271455
+camera1.mp4,1406,tr 3.mp4,No candidate,0.7973697600269236
+camera1.mp4,1429,tr 3.mp4,No candidate,0.7533496350292634
+camera1.mp4,1430,tr 3.mp4,51,0.6955714160276311
+camera1.mp4,1439,tr 3.mp4,No candidate,0.7536372783326776
+camera1.mp4,1442,tr 3.mp4,No candidate,0.8798222259804553
+camera1.mp4,1462,tr 3.mp4,No candidate,0.8058506118288988
+camera1.mp4,1463,tr 3.mp4,No candidate,0.7570980252185442
+camera1.mp4,1494,tr 3.mp4,No candidate,0.7883588590660957
+camera1.mp4,15,tr 3.mp4,No candidate,0.6563022606112472
+camera1.mp4,1505,tr 3.mp4,No candidate,0.6425810942622943
+camera1.mp4,1515,tr 3.mp4,No candidate,0.8245774031081985
+camera1.mp4,1519,tr 3.mp4,No candidate,0.8387835776543482
+camera1.mp4,1529,tr 3.mp4,No candidate,0.755117200533776
+camera1.mp4,1532,tr 3.mp4,No candidate,0.7435089393568582
+camera1.mp4,1536,tr 3.mp4,No candidate,0.5961524450467183
+camera1.mp4,1537,tr 3.mp4,No candidate,0.722005492278398
+camera1.mp4,1542,tr 3.mp4,No candidate,0.7716213708018393
+camera1.mp4,1543,tr 3.mp4,No candidate,0.8473239177791512
+camera1.mp4,1544,tr 3.mp4,No candidate,0.7826346972017741
+camera1.mp4,1555,tr 3.mp4,No candidate,0.8611715393132353
+camera1.mp4,1557,tr 3.mp4,59,0.8199130458366873
+camera1.mp4,156,tr 3.mp4,No candidate,0.7859610449196155
+camera1.mp4,1564,tr 3.mp4,No candidate,0.8270636816618724
+camera1.mp4,1573,tr 3.mp4,9,0.8474848273085798
+camera1.mp4,1580,tr 3.mp4,No candidate,0.6090861083007736
+camera1.mp4,1584,tr 3.mp4,91,0.8867736116128029
+camera1.mp4,159,tr 3.mp4,No candidate,0.6160259423565766
+camera1.mp4,1595,tr 3.mp4,No candidate,0.8168904221002905
+camera1.mp4,16,tr 3.mp4,34,0.7927025063926434
+camera1.mp4,1604,tr 3.mp4,100,0.8563426995960071
+camera1.mp4,1608,tr 3.mp4,No candidate,0.6475958077638541
+camera1.mp4,1611,tr 3.mp4,No candidate,0.7784766134810118
+camera1.mp4,1615,tr 3.mp4,No candidate,0.8737872745432949
+camera1.mp4,1616,tr 3.mp4,97,0.7990537799897572
+camera1.mp4,1619,tr 3.mp4,No candidate,0.6543018855176963
+camera1.mp4,162,tr 3.mp4,No candidate,0.6032557697748884
+camera1.mp4,1620,tr 3.mp4,No candidate,0.8324408895893343
+camera1.mp4,1624,tr 3.mp4,No candidate,0.8178105582882975
+camera1.mp4,164,tr 3.mp4,No candidate,0.8072175877099228
+camera1.mp4,166,tr 3.mp4,No candidate,0.8366546362519598
+camera1.mp4,17,tr 3.mp4,No candidate,0.8354833164887019
+camera1.mp4,175,tr 3.mp4,No candidate,0.8885478891526013
+camera1.mp4,18,tr 3.mp4,No candidate,0.7939080881774927
+camera1.mp4,186,tr 3.mp4,94,0.8329792452234108
+camera1.mp4,19,tr 3.mp4,No candidate,0.8542726943182273
+camera1.mp4,193,tr 3.mp4,No candidate,0.6852563442268517
+camera1.mp4,199,tr 3.mp4,No candidate,0.8551930802943561
+camera1.mp4,2,tr 3.mp4,No candidate,0.6835115835240764
+camera1.mp4,206,tr 3.mp4,No candidate,0.8051981431237281
+camera1.mp4,209,tr 3.mp4,No candidate,0.7065674216527363
+camera1.mp4,216,tr 3.mp4,No candidate,0.882698429479114
+camera1.mp4,22,tr 3.mp4,No candidate,0.6859776184012042
+camera1.mp4,220,tr 3.mp4,No candidate,0.8953391083821103
+camera1.mp4,229,tr 3.mp4,No candidate,0.9115655615688685
+camera1.mp4,234,tr 3.mp4,6,0.9023862406760876
+camera1.mp4,235,tr 3.mp4,No candidate,0.778879194842336
+camera1.mp4,248,tr 3.mp4,No candidate,0.9072486062762879
+camera1.mp4,249,tr 3.mp4,No candidate,0.8140496600168963
+camera1.mp4,252,tr 3.mp4,No candidate,0.7291898593399669
+camera1.mp4,259,tr 3.mp4,No candidate,0.8383072561413668
+camera1.mp4,260,tr 3.mp4,No candidate,0.9140390982774469
+camera1.mp4,277,tr 3.mp4,No candidate,0.6894665682769134
+camera1.mp4,282,tr 3.mp4,No candidate,0.9116328346874648
+camera1.mp4,293,tr 3.mp4,75,0.8436942405556671
+camera1.mp4,295,tr 3.mp4,No candidate,0.8352625609783817
+camera1.mp4,298,tr 3.mp4,No candidate,0.8842455621197057
+camera1.mp4,3,tr 3.mp4,No candidate,0.8327771173460345
+camera1.mp4,302,tr 3.mp4,14,0.8535625693554938
+camera1.mp4,305,tr 3.mp4,27,0.7575116801351534
+camera1.mp4,308,tr 3.mp4,No candidate,0.8005258005073881
+camera1.mp4,313,tr 3.mp4,No candidate,0.8733549033816381
+camera1.mp4,319,tr 3.mp4,No candidate,0.8394325021884311
+camera1.mp4,322,tr 3.mp4,103,0.7474838232573545
+camera1.mp4,329,tr 3.mp4,No candidate,0.844501498347883
+camera1.mp4,334,tr 3.mp4,36,0.6634885699975364
+camera1.mp4,337,tr 3.mp4,No candidate,0.8551619824582536
+camera1.mp4,345,tr 3.mp4,No candidate,0.8088074593549635
+camera1.mp4,346,tr 3.mp4,No candidate,0.794503855957652
+camera1.mp4,353,tr 3.mp4,No candidate,0.8378363233336001
+camera1.mp4,360,tr 3.mp4,No candidate,0.8155236057427128
+camera1.mp4,367,tr 3.mp4,No candidate,0.7453041817549322
+camera1.mp4,371,tr 3.mp4,No candidate,0.8454230365131146
+camera1.mp4,374,tr 3.mp4,No candidate,0.693973465340094
+camera1.mp4,375,tr 3.mp4,No candidate,0.8906375534878124
+camera1.mp4,376,tr 3.mp4,No candidate,0.8217095428163066
+camera1.mp4,377,tr 3.mp4,15,0.7782604727469107
+camera1.mp4,388,tr 3.mp4,No candidate,0.6274830375374496
+camera1.mp4,389,tr 3.mp4,No candidate,0.6827302819620369
+camera1.mp4,390,tr 3.mp4,No candidate,0.7273278137716911
+camera1.mp4,4,tr 3.mp4,No candidate,0.744414778768318
+camera1.mp4,407,tr 3.mp4,No candidate,0.7705587993282466
+camera1.mp4,413,tr 3.mp4,No candidate,0.7608967851152908
+camera1.mp4,420,tr 3.mp4,No candidate,0.852141871067057
+camera1.mp4,423,tr 3.mp4,No candidate,0.8768923688685775
+camera1.mp4,438,tr 3.mp4,19,0.7837927051600937
+camera1.mp4,443,tr 3.mp4,No candidate,0.8675471412360864
+camera1.mp4,444,tr 3.mp4,83,0.7236064272947138
+camera1.mp4,445,tr 3.mp4,No candidate,0.8404866882555552
+camera1.mp4,446,tr 3.mp4,No candidate,0.8642262635163414
+camera1.mp4,466,tr 3.mp4,No candidate,0.7360607014875656
+camera1.mp4,479,tr 3.mp4,No candidate,0.6703714473608336
+camera1.mp4,480,tr 3.mp4,No candidate,0.7451421955779114
+camera1.mp4,487,tr 3.mp4,No candidate,0.6151342626349201
+camera1.mp4,49,tr 3.mp4,No candidate,0.7990830571616487
+camera1.mp4,496,tr 3.mp4,48,0.8392602821910691
+camera1.mp4,5,tr 3.mp4,No candidate,0.7639459090520578
+camera1.mp4,50,tr 3.mp4,No candidate,0.631922275767097
+camera1.mp4,501,tr 3.mp4,No candidate,0.8664380215059103
+camera1.mp4,512,tr 3.mp4,88,0.7048556654825928
+camera1.mp4,514,tr 3.mp4,No candidate,0.7980389339799621
+camera1.mp4,515,tr 3.mp4,No candidate,0.7828639010332168
+camera1.mp4,516,tr 3.mp4,No candidate,0.7789154458498571
+camera1.mp4,523,tr 3.mp4,No candidate,0.7793647906955227
+camera1.mp4,525,tr 3.mp4,90,0.8961427450902779
+camera1.mp4,534,tr 3.mp4,No candidate,0.7275062155989435
+camera1.mp4,541,tr 3.mp4,No candidate,0.8642526348089491
+camera1.mp4,548,tr 3.mp4,No candidate,0.6121187082262078
+camera1.mp4,55,tr 3.mp4,No candidate,0.8079030458025867
+camera1.mp4,571,tr 3.mp4,No candidate,0.7065146635453851
+camera1.mp4,599,tr 3.mp4,No candidate,0.8352830535043547
+camera1.mp4,6,tr 3.mp4,No candidate,0.7316644608614338
+camera1.mp4,602,tr 3.mp4,No candidate,0.8821750287765163
+camera1.mp4,606,tr 3.mp4,No candidate,0.8661142328320477
+camera1.mp4,613,tr 3.mp4,33,0.761658604548866
+camera1.mp4,615,tr 3.mp4,No candidate,0.8789572128810329
+camera1.mp4,619,tr 3.mp4,No candidate,0.769040046560704
+camera1.mp4,62,tr 3.mp4,20,0.7450396353466319
+camera1.mp4,628,tr 3.mp4,No candidate,0.7901863295769789
+camera1.mp4,631,tr 3.mp4,No candidate,0.6466574732379828
+camera1.mp4,635,tr 3.mp4,No candidate,0.8215285691736944
+camera1.mp4,636,tr 3.mp4,101,0.8116979271863305
+camera1.mp4,657,tr 3.mp4,No candidate,0.843726125759434
+camera1.mp4,660,tr 3.mp4,No candidate,0.8592757411598262
+camera1.mp4,661,tr 3.mp4,No candidate,0.8194418072834455
+camera1.mp4,679,tr 3.mp4,No candidate,0.8246470012764429
+camera1.mp4,684,tr 3.mp4,No candidate,0.8468764186617399
+camera1.mp4,691,tr 3.mp4,89,0.8944412535442565
+camera1.mp4,694,tr 3.mp4,No candidate,0.6193626713707437
+camera1.mp4,7,tr 3.mp4,No candidate,0.7201437406536402
+camera1.mp4,707,tr 3.mp4,No candidate,0.768425079461471
+camera1.mp4,726,tr 3.mp4,No candidate,0.8208739342822715
+camera1.mp4,73,tr 3.mp4,45,0.8476181218148248
+camera1.mp4,730,tr 3.mp4,No candidate,0.8361587985206798
+camera1.mp4,74,tr 3.mp4,No candidate,0.7239332233584671
+camera1.mp4,745,tr 3.mp4,No candidate,0.8857933380165903
+camera1.mp4,750,tr 3.mp4,No candidate,0.8346958187139125
+camera1.mp4,759,tr 3.mp4,No candidate,0.7684183350942586
+camera1.mp4,760,tr 3.mp4,No candidate,0.6360390057883962
+camera1.mp4,765,tr 3.mp4,No candidate,0.8307875092557834
+camera1.mp4,770,tr 3.mp4,No candidate,0.7818037942586591
+camera1.mp4,771,tr 3.mp4,No candidate,0.8220251926644295
+camera1.mp4,772,tr 3.mp4,No candidate,0.8763047971981583
+camera1.mp4,773,tr 3.mp4,No candidate,0.7407295541403558
+camera1.mp4,78,tr 3.mp4,No candidate,0.6529675298764475
+camera1.mp4,782,tr 3.mp4,No candidate,0.632778464765218
+camera1.mp4,783,tr 3.mp4,No candidate,0.8271110189406321
+camera1.mp4,790,tr 3.mp4,37,0.7545479904697682
+camera1.mp4,791,tr 3.mp4,No candidate,0.8360573563891617
+camera1.mp4,796,tr 3.mp4,No candidate,0.7907238476300306
+camera1.mp4,8,tr 3.mp4,No candidate,0.7377647297771945
+camera1.mp4,82,tr 3.mp4,No candidate,0.6352071806120521
+camera1.mp4,826,tr 3.mp4,No candidate,0.8218809250144115
+camera1.mp4,828,tr 3.mp4,No candidate,0.8507792573830162
+camera1.mp4,83,tr 3.mp4,No candidate,0.761533385376735
+camera1.mp4,831,tr 3.mp4,No candidate,0.8331856182525366
+camera1.mp4,832,tr 3.mp4,No candidate,0.8083172347927782
+camera1.mp4,84,tr 3.mp4,No candidate,0.8240611577586272
+camera1.mp4,845,tr 3.mp4,35,0.6354424617794907
+camera1.mp4,863,tr 3.mp4,No candidate,0.8647365810829266
+camera1.mp4,864,tr 3.mp4,50,0.7684327045647581
+camera1.mp4,869,tr 3.mp4,104,0.8277878413563255
+camera1.mp4,884,tr 3.mp4,No candidate,0.7541134777965475
+camera1.mp4,9,tr 3.mp4,No candidate,0.8287262003393538
+camera1.mp4,906,tr 3.mp4,No candidate,0.7136158682811764
+camera1.mp4,91,tr 3.mp4,No candidate,0.8082684024604085
+camera1.mp4,914,tr 3.mp4,74,0.9168230392888692
+camera1.mp4,915,tr 3.mp4,No candidate,0.8578014501081307
+camera1.mp4,916,tr 3.mp4,No candidate,0.7726836608685357
+camera1.mp4,921,tr 3.mp4,No candidate,0.8663567867572072
+camera1.mp4,922,tr 3.mp4,No candidate,0.9100935726499078
+camera1.mp4,931,tr 3.mp4,No candidate,0.8699970119844236
+camera1.mp4,932,tr 3.mp4,No candidate,0.718491747449224
+camera1.mp4,941,tr 3.mp4,54,0.7927194943558538
+camera1.mp4,953,tr 3.mp4,98,0.869133074953625
+camera1.mp4,962,tr 3.mp4,No candidate,0.73854181581546
+camera1.mp4,971,tr 3.mp4,No candidate,0.7592847344341289
+camera1.mp4,975,tr 3.mp4,47,0.7428501513435564
+camera2.mp4,1,tr 3.mp4,No candidate,0.757330880902847
+camera2.mp4,10,tr 3.mp4,No candidate,0.7877324806715144
+camera2.mp4,104,tr 3.mp4,No candidate,0.6785553833571327
+camera2.mp4,107,tr 3.mp4,No candidate,0.765495973041647
+camera2.mp4,11,tr 3.mp4,No candidate,0.7121438386312658
+camera2.mp4,116,tr 3.mp4,No candidate,0.8484323180991096
+camera2.mp4,12,tr 3.mp4,No candidate,0.6827387211175513
+camera2.mp4,120,tr 3.mp4,No candidate,0.7657857505153365
+camera2.mp4,129,tr 3.mp4,No candidate,0.8038300960918363
+camera2.mp4,13,tr 3.mp4,98,0.7843044546158399
+camera2.mp4,130,tr 3.mp4,42,0.8577644004128957
+camera2.mp4,141,tr 3.mp4,No candidate,0.7503840663496264
+camera2.mp4,142,tr 3.mp4,No candidate,0.7624770551252718
+camera2.mp4,147,tr 3.mp4,No candidate,0.7769479484082533
+camera2.mp4,148,tr 3.mp4,No candidate,0.6268092009215138
+camera2.mp4,151,tr 3.mp4,No candidate,0.7895863794482093
+camera2.mp4,154,tr 3.mp4,No candidate,0.7262860887666593
+camera2.mp4,163,tr 3.mp4,No candidate,0.8166769732285235
+camera2.mp4,169,tr 3.mp4,No candidate,0.7937366054838619
+camera2.mp4,178,tr 3.mp4,No candidate,0.7776955498000713
+camera2.mp4,18,tr 3.mp4,No candidate,0.6935516142416172
+camera2.mp4,19,tr 3.mp4,No candidate,0.7488247506938144
+camera2.mp4,193,tr 3.mp4,No candidate,0.790072364488768
+camera2.mp4,196,tr 3.mp4,74,0.6487590717563138
+camera2.mp4,2,tr 3.mp4,No candidate,0.7657279306655402
+camera2.mp4,200,tr 3.mp4,No candidate,0.8152633360305013
+camera2.mp4,221,tr 3.mp4,No candidate,0.7940174116144181
+camera2.mp4,238,tr 3.mp4,No candidate,0.8264021097489049
+camera2.mp4,243,tr 3.mp4,No candidate,0.8278509671716617
+camera2.mp4,246,tr 3.mp4,No candidate,0.8184992084196187
+camera2.mp4,253,tr 3.mp4,No candidate,0.7629986677607754
+camera2.mp4,26,tr 3.mp4,No candidate,0.82495957007763
+camera2.mp4,261,tr 3.mp4,No candidate,0.7969559697264315
+camera2.mp4,264,tr 3.mp4,No candidate,0.8254680908226566
+camera2.mp4,277,tr 3.mp4,No candidate,0.7475195952270578
+camera2.mp4,287,tr 3.mp4,102,0.8825712050372809
+camera2.mp4,3,tr 3.mp4,No candidate,0.7560753524318398
+camera2.mp4,310,tr 3.mp4,No candidate,0.8079691907225154
+camera2.mp4,315,tr 3.mp4,No candidate,0.7630849309410421
+camera2.mp4,324,tr 3.mp4,No candidate,0.7833125741637127
+camera2.mp4,329,tr 3.mp4,59,0.6760649412558835
+camera2.mp4,338,tr 3.mp4,34,0.8550264147387152
+camera2.mp4,343,tr 3.mp4,No candidate,0.8031866822799226
+camera2.mp4,348,tr 3.mp4,No candidate,0.8227849947174346
+camera2.mp4,357,tr 3.mp4,No candidate,0.7041657089959543
+camera2.mp4,360,tr 3.mp4,No candidate,0.7545508082766526
+camera2.mp4,39,tr 3.mp4,94,0.7917668602128778
+camera2.mp4,398,tr 3.mp4,5,0.8574671359122739
+camera2.mp4,4,tr 3.mp4,90,0.6960122888527536
+camera2.mp4,405,tr 3.mp4,No candidate,0.8115564125894801
+camera2.mp4,406,tr 3.mp4,No candidate,0.7778922795846002
+camera2.mp4,413,tr 3.mp4,No candidate,0.8279811263857761
+camera2.mp4,42,tr 3.mp4,No candidate,0.7950802485347948
+camera2.mp4,426,tr 3.mp4,100,0.6202940650376604
+camera2.mp4,427,tr 3.mp4,49,0.8523239942019232
+camera2.mp4,459,tr 3.mp4,No candidate,0.7924855048826713
+camera2.mp4,462,tr 3.mp4,No candidate,0.68876522751347
+camera2.mp4,474,tr 3.mp4,No candidate,0.7021210422293933
+camera2.mp4,483,tr 3.mp4,No candidate,0.8473663800275186
+camera2.mp4,486,tr 3.mp4,No candidate,0.7375037112084515
+camera2.mp4,495,tr 3.mp4,No candidate,0.7919439557395738
+camera2.mp4,5,tr 3.mp4,No candidate,0.7612413238230922
+camera2.mp4,516,tr 3.mp4,No candidate,0.8077063746442368
+camera2.mp4,527,tr 3.mp4,No candidate,0.7118079515721542
+camera2.mp4,534,tr 3.mp4,No candidate,0.8131403888407589
+camera2.mp4,537,tr 3.mp4,No candidate,0.8357844603768083
+camera2.mp4,544,tr 3.mp4,No candidate,0.767836511956301
+camera2.mp4,548,tr 3.mp4,No candidate,0.8093599289566968
+camera2.mp4,552,tr 3.mp4,No candidate,0.7720792004660215
+camera2.mp4,562,tr 3.mp4,No candidate,0.7965609648199832
+camera2.mp4,567,tr 3.mp4,No candidate,0.7840424212899062
+camera2.mp4,572,tr 3.mp4,No candidate,0.7915911703217091
+camera2.mp4,574,tr 3.mp4,No candidate,0.8103023278644848
+camera2.mp4,589,tr 3.mp4,No candidate,0.7822556342513989
+camera2.mp4,59,tr 3.mp4,No candidate,0.7892948254860406
+camera2.mp4,590,tr 3.mp4,No candidate,0.8333045162179077
+camera2.mp4,593,tr 3.mp4,No candidate,0.774082273059431
+camera2.mp4,6,tr 3.mp4,No candidate,0.7916796345010174
+camera2.mp4,602,tr 3.mp4,No candidate,0.8071325023288813
+camera2.mp4,611,tr 3.mp4,No candidate,0.8278687179374401
+camera2.mp4,615,tr 3.mp4,No candidate,0.7898717384653166
+camera2.mp4,630,tr 3.mp4,30,0.6997235982630241
+camera2.mp4,631,tr 3.mp4,No candidate,0.8039076850412427
+camera2.mp4,640,tr 3.mp4,No candidate,0.8056056065757841
+camera2.mp4,649,tr 3.mp4,No candidate,0.8390031468105326
+camera2.mp4,683,tr 3.mp4,No candidate,0.7829847738480094
+camera2.mp4,691,tr 3.mp4,No candidate,0.7962470099274133
+camera2.mp4,698,tr 3.mp4,No candidate,0.8059975270988003
+camera2.mp4,7,tr 3.mp4,No candidate,0.7319157949318806
+camera2.mp4,70,tr 3.mp4,No candidate,0.7433096735453308
+camera2.mp4,700,tr 3.mp4,No candidate,0.7917293285566249
+camera2.mp4,705,tr 3.mp4,No candidate,0.7265456709691924
+camera2.mp4,716,tr 3.mp4,91,0.6357332840591816
+camera2.mp4,717,tr 3.mp4,93,0.6143575952031959
+camera2.mp4,718,tr 3.mp4,6,0.8335388659687619
+camera2.mp4,723,tr 3.mp4,No candidate,0.7086160678183235
+camera2.mp4,725,tr 3.mp4,No candidate,0.8306714259145334
+camera2.mp4,73,tr 3.mp4,No candidate,0.7377415411643666
+camera2.mp4,730,tr 3.mp4,No candidate,0.8021963311799827
+camera2.mp4,733,tr 3.mp4,No candidate,0.750013385001611
+camera2.mp4,734,tr 3.mp4,33,0.7070506900766313
+camera2.mp4,737,tr 3.mp4,No candidate,0.7233925122944881
+camera2.mp4,750,tr 3.mp4,No candidate,0.8057883299120154
+camera2.mp4,756,tr 3.mp4,No candidate,0.8075492649462702
+camera2.mp4,759,tr 3.mp4,No candidate,0.7995948333933691
+camera2.mp4,764,tr 3.mp4,No candidate,0.789735220101521
+camera2.mp4,765,tr 3.mp4,No candidate,0.8066444121609041
+camera2.mp4,766,tr 3.mp4,No candidate,0.7163438409720198
+camera2.mp4,768,tr 3.mp4,48,0.8282526083341757
+camera2.mp4,771,tr 3.mp4,No candidate,0.7994881526188105
+camera2.mp4,8,tr 3.mp4,No candidate,0.7909278090179968
+camera2.mp4,88,tr 3.mp4,No candidate,0.7827261648246546
+camera2.mp4,9,tr 3.mp4,No candidate,0.8122860757331423
+camera2.mp4,90,tr 3.mp4,No candidate,0.7403176327732571
+camera2.mp4,97,tr 3.mp4,No candidate,0.6968506485087951
